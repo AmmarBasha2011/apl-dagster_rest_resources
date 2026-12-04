@@ -1,0 +1,20 @@
+{
+  "name": "dagster_rest_resources",
+  "package": "dagster-rest-resources",
+  "version": "1.0.0",
+  "title": "مكتبة dagster_rest_resources — مكتبة dagster_rest_resources للغة APL للغة APL",
+  "description": "مكتبة dagster_rest_resources للغة APL. كلمات عربية للغة APL تلف حزمة dagster_rest_resources.",
+  "entry": "dagster_rest_resources_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dagster-rest-resources"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dagster_rest_resources"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dagster_rest_resources"
+}
